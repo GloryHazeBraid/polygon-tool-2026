@@ -1,0 +1,15 @@
+{
+  "build": "3ran-4d3fd8",
+  "stack": [
+    "java",
+    "csharp",
+    "lua"
+  ],
+  "flags": {
+    "core": false,
+    "utils": false,
+    "misc": false
+  },
+  "revision": 418,
+  "rev": "62dy-3834"
+}
